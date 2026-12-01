@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/icon.png" alt="WishTube icon" width="180">
+  <img src="images/wishtube.svg" alt="WishTube icon" width="180">
 </p>
 
 <h1 align="center">WishTube</h1>
